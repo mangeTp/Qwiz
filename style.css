@@ -1,3 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+.start-box{
+        /* display: flex;
+    justify-content: center;
+    flex-direction: column; */
+    text-align: center;
+    display: none;
+
+}
+
+.opisani{
+    padding: 70px 40px;
+    font-size: 25px;
+    color: white;
+    display: flex;
+    justify-content: center;
+}
+
+.button{
+    justify-content: center;
+    display: inline;
+    border: 2px solid black;
+    padding: 20px;
+    font-size: 40px;
+    border-radius:20px;
+    background-color: rgb(255, 238, 0);
+    text-align: center;
+}
+
 body{
-    font-size: 48px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: blueviolet;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;
+    font-variation-settings:
+    "wdth" 100;
+}
+
+
+
+
+
+.button-num{
+    justify-content: center;
+    display: inline;
+
+}
+
+.button-1{
+    display: inline;
+    padding: 10px;
+    font-size: 40px;
+    border-radius:20px;
+    background-color: rgb(135, 135, 135);
+}
+
+.button-2{
+    display: inline;
+    padding: 10px;
+    font-size: 40px;
+    border-radius:20px;
+    background-color: rgb(135, 135, 135);
+}
+
+.button-3{
+    display: inline;
+    padding: 10px;
+    font-size: 40px;
+    border-radius:20px;
+    background-color: rgb(135, 135, 135);
 }
